@@ -128,7 +128,7 @@ fr:{L:{it:'Informatique',tech:'Technique',other:'Autres',edu:'Formation',you:'Co
   {y:'2025–2026',c:'edu',t:'Licence maths-informatique, 1re année',d:'Université Claude Bernard Lyon 1, Villeurbanne (69100).',s:'Licence maths-info'},
   {y:'2026–2027',now:'étage actuel',c:'edu',t:'BTS SIO, 1re année',d:'Lycée Ella Fitzgerald, Vienne. Services Informatiques aux Organisations.',s:'BTS SIO'},
   {c:'you',t:'Me contacter',s:'Contact',you:1}],
- ASK:[['✉️','Email',EMAIL],['📍','Adresse','69007 Lyon'],['🚗','Permis','Permis B · mobile']]},
+ ASK:[['✉️','Email',EMAIL],['📍','Adresse','69007 Lyon']]},
 en:{L:{it:'IT',tech:'Technical',other:'Other',edu:'Education',you:'Contact',stage:'Internships',skill:'Skills'},
  ui:{pick:'Choose a floor',toc:'📄 View classic CV',back:'⬅ Back to the elevator',theme:'Theme ◐',snd:'Sound',print:'Print',floor:'Floor',next:'⬆ Next floor: ',all:'All',home:'⬇ Back to lobby',call:'Call',mail:'Send an email',soft:'Soft skills',
   stagesSub:'IT, technical and other',hint:'⬆ Explore my background floor by floor: buttons on the right, ↑ ↓ arrow keys or mouse wheel on the cabin.'},
@@ -153,14 +153,14 @@ en:{L:{it:'IT',tech:'Technical',other:'Other',edu:'Education',you:'Contact',stag
   {y:'2025–2026',c:'edu',t:"Bachelor's in Mathematics & Computer Science, 1st year",d:'Université Claude Bernard Lyon 1, Villeurbanne (69100).',s:'Math & CS degree'},
   {y:'2026–2027',now:'current floor',c:'edu',t:'BTS SIO, 1st year',d:'Lycée Ella Fitzgerald, Vienne. Two-year higher national diploma in IT Services for Organisations.',s:'BTS SIO'},
   {c:'you',t:'Get in touch',s:'Contact',you:1}],
- ASK:[['✉️','Email',EMAIL],['📍','Address','69007 Lyon, France'],['🚗','Driving licence','Full driving licence (B) · mobile']]}};
+ ASK:[['✉️','Email',EMAIL],['📍','Address','69007 Lyon, France']]}};
 let lang='fr';try{const l=localStorage.getItem('lang');if(D[l])lang=l}catch(e){}
 const T=()=>D[lang],N=D.fr.F.length;
 const card=(c,[e,t,d])=>`<div class="st" style="--c:var(--${c})"><span>${e}</span><div><b>${t}</b><p>${d}</p></div></div>`;
 const head_=(i,c,label)=>`<div class="big mono" style="--c:var(--${c})">${c==='you'?'★':i}</div><span class="pill" style="--c:var(--${c})">${label}</span>`;
 
 function room(i){const t=T(),f=t.F[i],u=t.ui,nx=i<N-1?`<p class="hint">${u.next}${t.F[i+1].s}</p>`:'';
- if(i===0)return `<div class="hero"><div><h1>ELHADJ BAH</h1><p>${t.title}</p><p style="color:var(--mut);font-size:.9rem">📍 69007 Lyon · 🚗 ${t.ASK[2][2].split(' · ')[0]}</p></div></div>
+ if(i===0)return `<div class="hero"><div><h1>ELHADJ BAH</h1><p>${t.title}</p><p style="color:var(--mut);font-size:.9rem">📍 69007 Lyon</p></div></div>
   <h3>${t.h.profil}</h3><p>${t.profil}</p>
   <h3>${t.h.contact}</h3><p><span style="overflow-wrap:anywhere">${EMAIL}</span></p>
   <h3>${t.h.langues}</h3><div>${t.langs.map(([n,w])=>`${n}<div class="meter"><i style="width:${w}%"></i></div>`).join('')}</div>
