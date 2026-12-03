@@ -209,8 +209,21 @@ footer{padding-block:28px;color:var(--muted);font-size:13px;border-top:1px solid
       <div class="links"><a href="../">Visiter la tour ↗</a></div>
     </article>
 
+    <article class="proj" data-t="stage">
+      <header><span class="id">RÉAL-04</span><span class="ctx">Demande de Babolat</span></header>
+      <h3>Site web d'un tournoi par équipes</h3>
+      <p>Babolat m'a demandé un site pour suivre un tournoi de 5 équipes, aux couleurs de la marque. Je l'ai réalisé avec l'aide de l'intelligence artificielle.</p>
+      <ul>
+        <li>Calendrier en 5 tours : chaque équipe affronte toutes les autres</li>
+        <li>Saisie des scores et classement calculé automatiquement</li>
+        <li>Finale entre les deux premiers, avec une animation pour le vainqueur</li>
+      </ul>
+      <div class="comps"><i>C3</i><i>C4</i><i>C5</i></div>
+      <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>IA</span></div>
+    </article>
+
     <article class="proj" data-t="form perso">
-      <header><span class="id">RÉAL-04</span><span class="ctx">Formation et perso</span></header>
+      <header><span class="id">RÉAL-05</span><span class="ctx">Formation et perso</span></header>
       <h3>Montage, diagnostic et dépannage de PC</h3>
       <p>Assembler un ordinateur, trouver d'où vient une panne et la réparer : matériel, système, pilotes.</p>
       <div class="comps"><i>C1</i><i>C2</i></div>
@@ -218,7 +231,7 @@ footer{padding-block:28px;color:var(--muted);font-size:13px;border-top:1px solid
     </article>
 
     <article class="proj" data-t="form">
-      <header><span class="id">RÉAL-05</span><span class="ctx">Formation · Licence maths-info</span></header>
+      <header><span class="id">RÉAL-06</span><span class="ctx">Formation · Licence maths-info</span></header>
       <h3>Premiers programmes en Python</h3>
       <p>En licence maths-informatique à Lyon 1, j'ai appris les bases de la programmation en Python : variables, boucles, fonctions et résolution de petits problèmes.</p>
       <div class="comps"><i>C6</i></div>
@@ -226,7 +239,7 @@ footer{padding-block:28px;color:var(--muted);font-size:13px;border-top:1px solid
     </article>
 
     <article class="proj" data-t="form">
-      <header><span class="id">RÉAL-06</span><span class="ctx">Formation · Bac pro SN</span></header>
+      <header><span class="id">RÉAL-07</span><span class="ctx">Formation · Bac pro SN</span></header>
       <h3>Installation de matériel son et vidéo</h3>
       <p>Option audiovisuel du Bac pro Systèmes Numériques : installation, câblage et réglage d'équipements son et vidéo.</p>
       <div class="comps"><i>C1</i></div>
@@ -243,7 +256,7 @@ footer{padding-block:28px;color:var(--muted);font-size:13px;border-top:1px solid
   </div>
   <div class="tablebox">
     <table>
-      <thead><tr><th>Compétence</th><th>01</th><th>02</th><th>03</th><th>04</th><th>05</th><th>06</th></tr></thead>
+      <thead><tr id="synh"><th>Compétence</th></tr></thead>
       <tbody id="syn"></tbody>
     </table>
   </div>
@@ -327,6 +340,7 @@ chips.forEach(c=>c.addEventListener('click',()=>{
 }));
 // synthesis table built from the project cards
 const C=[['C1',"Gérer le patrimoine informatique"],['C2',"Répondre aux incidents et aux demandes d'assistance"],['C3',"Développer la présence en ligne de l'organisation"],['C4',"Travailler en mode projet"],['C5',"Mettre à disposition des utilisateurs un service informatique"],['C6',"Organiser son développement professionnel"]];
+document.getElementById('synh').innerHTML+=projs.map(p=>`<th>${p.querySelector('.id').textContent.slice(-2)}</th>`).join('');
 const has=projs.map(p=>[...p.querySelectorAll('.comps i')].map(i=>i.textContent));
 document.getElementById('syn').innerHTML=C.map(([k,l])=>`<tr><td><span class="code">${k}</span>${l}</td>${has.map(h=>`<td class="c">${h.includes(k)?'<b aria-label="oui">✓</b>':''}</td>`).join('')}</tr>`).join('');
 // copy email
