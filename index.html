@@ -9,10 +9,10 @@
 :root[data-theme=dark]{--bg:#15120f;--card:#1f1b17;--tan:#3a2f24;--dk:#d8b48a;--tx:#efe6da;--mut:#a89884;--metal:#4a423a;--metal2:#2c2620;--sky:linear-gradient(#070d1f,#1d2747);--orb:#f2efe2;--concrete:#4b4640;--concrete2:#3d3934;--win:#161d2b;--warm:#d9a441;--street:#24221f;--sil:#120c06e6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;padding:16px}
-:root{--fh:clamp(60px,calc((100vh - 200px) / 7.3),130px)}
+:root{--fh:clamp(60px,calc((100vh - 200px) / 7.3),190px)}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 button{font:inherit;cursor:pointer;color:inherit}
-.wrap{max-width:1700px;margin:auto;display:grid;grid-template-columns:minmax(250px,.85fr) minmax(0,2fr) 240px;gap:18px;align-items:stretch;min-height:calc(100vh - 32px)}
+.wrap{max-width:none;margin:auto;display:grid;grid-template-columns:minmax(250px,.85fr) minmax(0,2fr) 240px;gap:18px;align-items:stretch;min-height:calc(100vh - 32px)}
 .cab{display:flex;flex-direction:column}
 /* gaine */
 /* tour */
@@ -189,8 +189,8 @@ fr:{L:{it:'Informatique',tech:'Technique',other:'Autres',edu:'Formation',you:'Co
  profil:"Étudiant en BTS SIO, je suis curieux, déterminé et motivé. L'informatique et l'automatisation m'intéressent particulièrement, et j'aime comprendre comment les choses fonctionnent. Mes stages dans différents domaines m'ont appris à m'adapter vite et à travailler en autonomie. Quand je rencontre un problème, je cherche jusqu'à trouver une solution.",
  h:{profil:'Profil',contact:'Contact',langues:'Langues',interets:"Centres d'intérêt",comp:'Compétences',form:'Formation',stages:'Stages'},
  langs:[['Français — langue maternelle',100],['Anglais — B1',55]],
- interets:"🏋️ Sport à la maison · 🤖 Intelligence artificielle : je fais de la veille et j'apprends en continu, car le domaine évolue chaque jour.",
- interetsP:'Sport à la maison · Intelligence artificielle (veille et apprentissage en continu)',
+ interets:"🤖 Intelligence artificielle : je fais de la veille et j'apprends en continu, car le domaine évolue chaque jour.",
+ interetsP:'Intelligence artificielle (veille et apprentissage en continu)',
  S:[{y:'Terminale',c:'it',t:'FedEx — Automatisation',d:'Automatisation de tâches avec Power Automate.'},
   {y:'Première',c:'it',t:'FedEx — Service informatique',d:'Automatisation de tâches avec Power Automate, en équipe avec le responsable informatique.'},
   {y:'Première',c:'tech',t:'Babolat — Laboratoire de tests',d:'Test de raquettes de joueurs professionnels.'},
@@ -214,8 +214,8 @@ en:{L:{it:'IT',tech:'Technical',other:'Other',edu:'Education',you:'Contact',stag
  profil:"As a BTS SIO student, I am curious, determined and motivated. I am particularly interested in IT and automation, and I enjoy understanding how things work. My internships in different fields taught me to adapt quickly and to work independently. When I face a problem, I keep looking until I find a solution.",
  h:{profil:'Profile',contact:'Contact',langues:'Languages',interets:'Interests',comp:'Skills',form:'Education',stages:'Internships'},
  langs:[['French — native',100],['English — B1',55]],
- interets:'🏋️ Home workouts · 🤖 Artificial intelligence: I keep up with it and keep learning, because the field changes every day.',
- interetsP:'Home workouts · Artificial intelligence (tech watch and continuous learning)',
+ interets:'🤖 Artificial intelligence: I keep up with it and keep learning, because the field changes every day.',
+ interetsP:'Artificial intelligence (tech watch and continuous learning)',
  S:[{y:'12th grade',c:'it',t:'FedEx — Automation',d:'Task automation with Power Automate.'},
   {y:'11th grade',c:'it',t:'FedEx — IT department',d:'Task automation with Power Automate, working with the IT manager.'},
   {y:'11th grade',c:'tech',t:'Babolat — Testing laboratory',d:"Testing professional players' rackets."},
